@@ -205,7 +205,7 @@ def main():
         "-i", wav_path, "-i", meta,
         "-map", "0:a", "-map_metadata", "1", "-map_chapters", "1",
         "-af", "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=9",
-        "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "64k",
+        "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "48k",
         "-id3v2_version", "3", mp3,
     ], check=True)
     os.remove(wav_path)
