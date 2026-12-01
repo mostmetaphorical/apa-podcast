@@ -9,7 +9,7 @@ Narrator: We'll come back to Biscuit. By the end of this episode you'll know exa
 [0:36] Welcome back to the recovery room
 
 Narrator: This is The Recovery Room: one surgery day at the Austin Pets Alive clinic, told from the recovery cot. The animals and the people in it are made up. The procedures come from the clinic's own documents: the volunteer how-to, the recovery technician procedures, the recovery tech cheat sheet, and the recovery training checklist.
-Narrator: This is the second recording of this episode. The first one left you a list of questions for the clinic staff, and you went and asked them. Their answers are in here now, along with the newest versions of the documents. Where the documents still disagree, I'll say so. The order of authority is simple: what the clinic staff tell you on shift comes first, then the written procedures, then the published veterinary research.
+Narrator: This is the third recording of this episode. Earlier versions left you a list of questions for the clinic staff, and you went and asked them. Their answers are in here now, along with the newest versions of the documents. Where the documents still disagree, I'll say so. The order of authority is simple: what the clinic staff tell you on shift comes first, then the written procedures, then the published veterinary research.
 Narrator: And every rule comes with its reason. A rule with a reason is much easier to remember, and much easier to apply when something happens that the rule didn't quite predict.
 Narrator: One thing before we start. This is a study aid. On a real shift, the official documents and the staff in the room always win.
 
@@ -76,7 +76,7 @@ Narrator: Biscuit takes a big, slightly offended breath. Then another.
 Nell: Good. That's exactly right. Call first, then pat. Keep rubbing him. He's a heavy sleeper.
 Narrator: Why does a pat work? For the same reason rubbing does. Breathing under anesthesia depends on the brain's drive to breathe, and the drugs blunt that drive. A sharp physical stimulus kicks it back on. Most of the time, that's all it takes. When it isn't, you want a tech's hands already on the way, which is why you call first.
 
-[13:13] Part four. The tube
+[13:14] Part four. The tube
 
 Narrator: A few minutes later, Roo begins to stir. He coughs around his tube, a wet, gaggy cough. Your instinct says pull it out. Don't.
 Nell: Coughing isn't the signal. Swallowing is.
@@ -87,12 +87,12 @@ Nell: Cuff, tie, out.
 Narrator: Cuff first. Near the tip of the tube is a small balloon, the cuff, inflated to seal the tube inside the windpipe. Before the tube comes out, you deflate the cuff with the syringe on the cot. Pull the tube with the cuff still inflated, and you drag a balloon through the narrowest part of the airway, the voice box. That can scrape or even tear the lining, especially in small, delicate airways.
 Narrator: Then undo the tie that holds the tube to the jaw. Then slide the tube out in one smooth motion, following its curve. Afterwards, the cuff gets blown back up and the tube goes into the cleaning solution, so the whole balloon gets cleaned. At the end of the day, the tubes are scrubbed inside and out with a soapy brush, with the cuff inflated only to a soft bubble, not taut.
 Narrator: Now, cats. At the clinic, most cats aren't intubated at all. They're kept asleep with anesthetic gas without a breathing tube, which is why you should check each animal rather than assuming. But every so often, a cat with a particular condition is intubated, and you saw one. Here's what the vet told you to do.
-Nell: An intubated cat lies on its chest, sternal, not on its side. And the tube stays in until the cat can lift its head and is looking around.
-Narrator: Why sternal? Lying on its chest lets both lungs expand evenly. On its side, the lower lung gets squashed by the weight of the body and the organs. It also keeps the head and neck lined up with the tube, so the airway stays straight and open. The feline anesthesia guidelines from the American Association of Feline Practitioners treat getting back onto the chest as one of the milestones of a good recovery.
+Nell: The tube stays in until the cat can lift its head and is looking around.
+Narrator: How that cat should lie while the tube is in is still being confirmed with the staff, so this episode doesn't teach a position yet. Ask a tech when you meet one.
 Narrator: Here's the one place where the vet's instruction and the general literature point different ways, so it's flagged for you. Veterinary nursing references usually take a cat's tube out earlier than a dog's, before full swallowing, at the first ear flick or strong blink, because cats are prone to a spasm of the voice box when something irritates it. Keeping the tube in until the head is up is the opposite approach, and it's the one used for animals whose airway can't be trusted on its own, like flat-faced breeds.
 Narrator: So the likely explanation is that it was about that cat's condition, not a rule for every cat. The vet's instruction wins on shift, every time. But it's worth one quick question next time: was that for this cat, or for every intubated cat?
 
-[16:38] Part five. Sheet, scan, swallow, shots
+[16:18] Part five. Sheet, scan, swallow, shots
 
 Narrator: Roo is breathing, his heart is steady, he's warm, and he's been rubbed half awake. Now it's the paperwork's turn. The second half of the routine is four more words. Sheet. Scan. Swallow. Shots.
 Narrator: Sheet. Read the surgery sheet. It tells you whether Roo needs vaccines, dewormer, a heartworm test, a microchip, or extra medicine. Gather everything now, so you never have to leave the cot.
@@ -111,7 +111,7 @@ Narrator: One vaccine has an extra rule: rabies. The clinic's vaccination protoc
 Narrator: The protocol gives the law as the reason. It also describes how the vet is asked when they're not in the room: a message with a photo, of the front teeth if the animal's age isn't known for sure, so the vet can judge it. The written protocol even has a fallback for when the vet doesn't reply in time. In recovery, though, the staff gave you the simpler rule, and it's the stricter one: no tick, no rabies. Stricter wins. Ask a tech if a sheet is unclear.
 Narrator: Medicine by mouth follows the airway logic, and this time the documents are explicit. Pills and liquids only go in once the animal is swallowing and alert. Anything you put in the mouth of an animal that can't swallow properly can end up in its lungs.
 
-[19:46] Part six. Pip, small and cold
+[19:26] Part six. Pip, small and cold
 
 Narrator: At noon, the kittens start arriving. The first is Pip, a ten-week-old ginger kitten. She weighs one point two kilos, under three pounds, and she comes off the table noticeably cool.
 Narrator: This is why warm is one of the four words.
@@ -119,14 +119,14 @@ Nell: Small things get cold fast, and cold things wake up slowly.
 Narrator: Pip loses heat for three reasons. First, anesthesia switches off much of the body's thermostat. The drugs open up the blood vessels in the skin, so warm blood flows out to the surface and loses its heat, and shivering doesn't work properly. Second, a spay means an open belly for a while, and an open belly loses heat like an open window. Third, size. A small body has a lot of surface for its volume, so it loses heat much faster than a big one. That's why the documents single out kittens, puppies, and dogs under two point three kilos, five pounds.
 Narrator: And cold makes everything else worse. A cold body breaks down drugs more slowly, so the anesthetic hangs around longer, so the animal stays sleepy, moves less and makes less heat. It's a loop, and your job is to break it.
 Narrator: So, heating pad on low, never higher, with a dry towel between Pip and the pad. A sedated animal can't move away from something too hot, and heating-pad burns often don't show up until days later, long after the animal has gone home.
-Narrator: Cover her ears, her tail and her paws. They're thin and they stick out, so they leak heat. But never cover the nose or the mouth.
+Narrator: Cover her body, her back legs and her tail. Thin parts that stick out leak heat. But her head and front legs stay out of the towel, as the staff teach, so her face and breathing stay in view.
 Narrator: And if a towel gets wet, swap it straight away. Water pulls heat out of a body roughly twenty-five times faster than air does.
-Narrator: There's still one tension in the documents here, and it's still open. The volunteer how-to says wrap them up. The cheat sheet says no towels covering sedated animals: everyone stays in full view. The way to satisfy both is to cover the body, ears, paws and tail, and leave the head and chest where you can see them breathe. That's my best reading, and it fits the published guidelines, but it's a question for the staff.
+Narrator: The documents pull two ways here. The volunteer how-to says wrap them up. The cheat sheet says no towels covering sedated animals: everyone stays in full view. The staff settled it for you: cover the body, but keep the head and the front legs out. That keeps most of the warmth in, while the face, the gums and the front of the chest stay where you can see them breathing.
 Narrator: Once Pip is awake and swallowing, she gets a little food: half a milliliter to one milliliter of gruel or wet food, a little on the tongue, or by syringe. Every animal under three pounds, about one point four kilos, gets it. That one is in every version of the documents.
 Narrator: The reason is energy, not a sugar emergency. A kitten this size has very little stored energy, she's been fasted, and she's just spent half an hour fighting the cold. A little food once she can swallow gets her fuelled up without anyone having to guess about her blood sugar.
 Nell: Only once she's swallowing, mind. Same rule as the pills. Food in a throat that can't swallow goes the wrong way.
 
-[22:36] Part seven. Juniper, and the drugs
+[22:16] Part seven. Juniper, and the drugs
 
 Narrator: At one o'clock, Juniper arrives. She's a feral cat from a barn colony, and she's the reason the cheat sheet has a special line about towels. A feral cat can be partly covered, as long as one side stays open and visible. Waking up in full view of a room full of humans is frightening for a feral cat, and a calmer feral cat is safer for everyone.
 Narrator: Juniper wakes up weird. Her eyes are wide open, with huge pupils. Her head bobs. She stares intently at a corner of the room where nothing is happening.
@@ -136,9 +136,9 @@ Narrator: The difference matters. Weird means the drugs are wearing off on their
 Narrator: If you've watched a tech give a sleepy animal a small injection, and seen it perk up a few minutes later, that was a reversal drug. How it works explains a few other things too.
 Narrator: Most house cats here are sedated with a mix called D K T: dexmedetomidine, ketamine and butorphanol. Dexmedetomidine provides the deep, heavy sleep, and it also slows the heart, which is one reason the techs watch heart rate so closely. It has an antidote, atipamezole, sold as Antisedan, which blocks exactly the receptor dexmedetomidine works on. Give it, and that part of the sedation lifts.
 Narrator: But it only reverses that one drug. The ketamine is still working, so a reversed cat can still look drunk and wobbly. Juniper, as a feral, got a different mix called T K X, and its reversal, yohimbine, only undoes the xylazine, one of its three drugs. And the dogs' usual sedation, ketamine with acepromazine, has no reversal at all. They sleep it off, which is one more reason the rubbing matters.
-Narrator: Drugs are drawn up and dosed by techs. Whether volunteers ever give a reversal injection is still a question for the staff.
+Narrator: Drugs are drawn up and dosed by techs, but at the clinic volunteers do give the reversal injection. So know what it does, and what it doesn't: it lifts one drug, not the whole sedation, and a reversed animal still needs watching.
 
-[25:05] Part eight. The two o'clock crush
+[24:52] Part eight. The two o'clock crush
 
 Narrator: By two o'clock the cot is full. Three cats, two dogs and a puppy, all at different stages of waking up.
 Narrator: First rule of a crowded cot: keep them apart. Nobody touches anybody. Nobody shares a towel or a blanket. And nobody lies facing anybody else, where they could breathe on each other's faces.
@@ -157,7 +157,7 @@ Narrator: Biscuit, meanwhile, is ready for his kennel. His head is up, steady, a
 Narrator: But Biscuit weighs thirty-two kilos, about seventy pounds. Anything over twenty kilos, forty-five pounds, gets two people. Partly for your back. Partly because the last thing a dog with a fresh belly incision needs is to be dropped.
 Narrator: And recovery doesn't stop at the kennel door. Every time you walk past the kennels or the hallway, you look in. Is the animal alert enough? Drunk is fine, flat isn't. Are the gums still pink? Is the incision clean and not dripping? Has every small animal been fed a little? The animals in kennels are the ones nobody is watching closely any more, which is exactly why they get a glance every time you pass.
 
-[28:27] Part nine. Five o'clock
+[28:13] Part nine. Five o'clock
 
 Narrator: Through the afternoon, the techs start calling caretakers to come for their animals. The rule is different for cats and dogs. A cat's caretaker can be called as soon as the cat is in its carrier. A dog's caretaker isn't called until the dog can crawl or stand on its own.
 Narrator: The documents don't say why. The likely reason is practical. A cat in a carrier can be handed over as it is. A dog has to leave on its own feet, or nearly, and nobody wants a foster to arrive and find their dog still flat on the floor.
@@ -170,15 +170,14 @@ Narrator: Four. The take-home medicine is handed over.
 Narrator: If three or more people are waiting, or anyone has waited more than fifteen minutes, ask the surgery tech or the gopher for help.
 Narrator: Then the kennels get cleaned twice. First, spray with disinfectant and wipe them out. Then spray again and leave them to air dry. The first pass removes the dirt. The second pass is the one that kills germs, and it only works if the disinfectant stays wet on the surface long enough to do its job.
 
-[29:59] Part ten. What's still open
+[29:45] Part ten. What's still open
 
-Narrator: Before the quiz, the short list that's left for the staff. The first recording had four questions. You got two answered. Here's what remains, plus one new one.
-Narrator: One. How much can you cover a recovering animal with towels?
-Narrator: Two. Do volunteers ever give the reversal injection?
-Narrator: Three. For heart rate, is a cat between one hundred and one hundred and twenty a call, as the staff's number says, or fine, as the cheat sheet's number says?
-Narrator: Four. Was keeping the tube in until the head was up a rule for that one cat, or for every intubated cat?
+Narrator: Before the quiz, the short list that's left for the staff.
+Narrator: One. How should an intubated cat be positioned while the tube is in?
+Narrator: Two. For heart rate, is a cat between one hundred and one hundred and twenty a call, as the staff's number says, or fine, as the cheat sheet's number says?
+Narrator: Three. Was keeping the tube in until the head was up a rule for that one cat, or for every intubated cat?
 
-[30:34] Part eleven. The drive-time quiz
+[30:11] Part eleven. The drive-time quiz
 
 Narrator: Quiz time. I'll ask a question and leave a pause. Answer out loud. Any passengers will just have to cope.
 Narrator: Question one. What are the four words for the moment an animal lands on the cot?
@@ -191,8 +190,8 @@ Narrator: Question four. A dog coughs around its tube. Do you take the tube out?
 Narrator: No. Wait for a swallow, or the head lifting. Coughing is just irritation.
 Narrator: Question five. What has to happen right before the tube comes out, and why?
 Narrator: Deflate the cuff, so you don't drag a balloon through the voice box. Cuff, tie, out.
-Narrator: Question six. An intubated cat comes into recovery. How does it lie, and when does the tube come out?
-Narrator: On its chest, sternal. The tube stays in until it lifts its head and looks around, as the vet instructed.
+Narrator: Question six. An intubated cat comes into recovery. When does the tube come out?
+Narrator: When it lifts its head and looks around, as the vet instructed.
 Narrator: Question seven. The pulse oximeter reads ninety-four percent. What do you do?
 Narrator: Tell a tech. The clinic's target is above ninety-six.
 Narrator: Question eight. What are the minimum heart rates the staff gave you?
@@ -211,10 +210,12 @@ Narrator: Question fourteen. A cat in its kennel is wobbly, head-bobbing and sta
 Narrator: No. That's the ketamine. Lethargy is the problem: a cat that can't lift its head.
 Narrator: Question fifteen. An animal's chest hasn't moved for seven seconds after landing. As a volunteer, what's your first move?
 Narrator: Call a tech, out loud. Then pat the chest.
-Narrator: Question sixteen. What two words get an animal off the cot and into its kennel?
+Narrator: Question sixteen. How much of a recovering animal can a towel cover?
+Narrator: The body. Keep the head and the front legs out.
+Narrator: Question seventeen. What two words get an animal off the cot and into its kennel?
 Narrator: Pink and up.
 
-[35:10] Sign-off
+[34:57] Sign-off
 
 Narrator: That's the recovery room. Four words to land: breathe, beat, warm, rub. Four words for the paperwork: sheet, scan, swallow, shots. Two words to leave: pink and up.
 Narrator: And behind every one of them is the same idea. The drugs are still working after the surgery stops, and for those first ten minutes, you're the one watching.
