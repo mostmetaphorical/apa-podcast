@@ -1,11 +1,11 @@
 #! id: ep01
 #! number: 1
-#! version: 2
+#! version: 3
 #! title: Episode 1: The Recovery Room
 #! cohost: Nell
 #! published: 2026-12-01
 #! description: One routine surgery day from the recovery cot: the first ten minutes, vitals, the tube, paperwork, kittens, ketamine and discharge. Re-recorded with the clinic staff's answers and the 2026 SOPs.
-#! changes: Version 2. No routine sugar water (newer SOPs and staff). Pulse oximeter target 96. Heart-rate minimums 120 for smaller animals and 60 for large dogs, as the staff teach. Cats are usually not intubated; when one is, it lies sternal and keeps the tube until it lifts its head and looks around. Peroxide goes beside the incision, not on it. Rabies needs the vet's yes on the sheet.
+#! changes: Version 3. Towels: cover the body, keep the head and front legs out (staff). Volunteers do give reversal injections (staff). Intubated-cat positioning removed until it's confirmed. Version 2 added: no routine sugar water, pulse oximeter target 96 (APA documents), heart-rate minimums 120 for smaller animals and 60 for large dogs (staff), intubated cats keep the tube until they lift their head and look around, peroxide beside the incision, rabies only with the vet's yes on the sheet.
 # Format: "N:" narrator, "M:" Nell (the recovery tech), "~ 3" = 3 seconds of silence,
 # "== Title" = new chapter (a soft chime plays). Lines starting with # are ignored.
 # Text is written to be spoken: numbers and abbreviations are spelled out on purpose.
@@ -25,7 +25,7 @@ N: We'll come back to Biscuit. By the end of this episode you'll know exactly wh
 == Welcome back to the recovery room
 
 N: This is The Recovery Room: one surgery day at the Austin Pets Alive clinic, told from the recovery cot. The animals and the people in it are made up. The procedures come from the clinic's own documents: the volunteer how-to, the recovery technician procedures, the recovery tech cheat sheet, and the recovery training checklist.
-N: This is the second recording of this episode. The first one left you a list of questions for the clinic staff, and you went and asked them. Their answers are in here now, along with the newest versions of the documents. Where the documents still disagree, I'll say so. The order of authority is simple: what the clinic staff tell you on shift comes first, then the written procedures, then the published veterinary research.
+N: This is the third recording of this episode. Earlier versions left you a list of questions for the clinic staff, and you went and asked them. Their answers are in here now, along with the newest versions of the documents. Where the documents still disagree, I'll say so. The order of authority is simple: what the clinic staff tell you on shift comes first, then the written procedures, then the published veterinary research.
 N: And every rule comes with its reason. A rule with a reason is much easier to remember, and much easier to apply when something happens that the rule didn't quite predict.
 N: One thing before we start. This is a study aid. On a real shift, the official documents and the staff in the room always win.
 
@@ -108,8 +108,8 @@ N: Cuff first. Near the tip of the tube is a small balloon, the cuff, inflated t
 N: Then undo the tie that holds the tube to the jaw. Then slide the tube out in one smooth motion, following its curve. Afterwards, the cuff gets blown back up and the tube goes into the cleaning solution, so the whole balloon gets cleaned. At the end of the day, the tubes are scrubbed inside and out with a soapy brush, with the cuff inflated only to a soft bubble, not taut.
 ~ 1
 N: Now, cats. At the clinic, most cats aren't intubated at all. They're kept asleep with anesthetic gas without a breathing tube, which is why you should check each animal rather than assuming. But every so often, a cat with a particular condition is intubated, and you saw one. Here's what the vet told you to do.
-M: An intubated cat lies on its chest, sternal, not on its side. And the tube stays in until the cat can lift its head and is looking around.
-N: Why sternal? Lying on its chest lets both lungs expand evenly. On its side, the lower lung gets squashed by the weight of the body and the organs. It also keeps the head and neck lined up with the tube, so the airway stays straight and open. The feline anesthesia guidelines from the American Association of Feline Practitioners treat getting back onto the chest as one of the milestones of a good recovery.
+M: The tube stays in until the cat can lift its head and is looking around.
+N: How that cat should lie while the tube is in is still being confirmed with the staff, so this episode doesn't teach a position yet. Ask a tech when you meet one.
 N: Here's the one place where the vet's instruction and the general literature point different ways, so it's flagged for you. Veterinary nursing references usually take a cat's tube out earlier than a dog's, before full swallowing, at the first ear flick or strong blink, because cats are prone to a spasm of the voice box when something irritates it. Keeping the tube in until the head is up is the opposite approach, and it's the one used for animals whose airway can't be trusted on its own, like flat-faced breeds.
 N: So the likely explanation is that it was about that cat's condition, not a rule for every cat. The vet's instruction wins on shift, every time. But it's worth one quick question next time: was that for this cat, or for every intubated cat?
 
@@ -140,9 +140,9 @@ M: Small things get cold fast, and cold things wake up slowly.
 N: Pip loses heat for three reasons. First, anesthesia switches off much of the body's thermostat. The drugs open up the blood vessels in the skin, so warm blood flows out to the surface and loses its heat, and shivering doesn't work properly. Second, a spay means an open belly for a while, and an open belly loses heat like an open window. Third, size. A small body has a lot of surface for its volume, so it loses heat much faster than a big one. That's why the documents single out kittens, puppies, and dogs under two point three kilos, five pounds.
 N: And cold makes everything else worse. A cold body breaks down drugs more slowly, so the anesthetic hangs around longer, so the animal stays sleepy, moves less and makes less heat. It's a loop, and your job is to break it.
 N: So, heating pad on low, never higher, with a dry towel between Pip and the pad. A sedated animal can't move away from something too hot, and heating-pad burns often don't show up until days later, long after the animal has gone home.
-N: Cover her ears, her tail and her paws. They're thin and they stick out, so they leak heat. But never cover the nose or the mouth.
+N: Cover her body, her back legs and her tail. Thin parts that stick out leak heat. But her head and front legs stay out of the towel, as the staff teach, so her face and breathing stay in view.
 N: And if a towel gets wet, swap it straight away. Water pulls heat out of a body roughly twenty-five times faster than air does.
-N: There's still one tension in the documents here, and it's still open. The volunteer how-to says wrap them up. The cheat sheet says no towels covering sedated animals: everyone stays in full view. The way to satisfy both is to cover the body, ears, paws and tail, and leave the head and chest where you can see them breathe. That's my best reading, and it fits the published guidelines, but it's a question for the staff.
+N: The documents pull two ways here. The volunteer how-to says wrap them up. The cheat sheet says no towels covering sedated animals: everyone stays in full view. The staff settled it for you: cover the body, but keep the head and the front legs out. That keeps most of the warmth in, while the face, the gums and the front of the chest stay where you can see them breathing.
 ~ 1
 N: Once Pip is awake and swallowing, she gets a little food: half a milliliter to one milliliter of gruel or wet food, a little on the tongue, or by syringe. Every animal under three pounds, about one point four kilos, gets it. That one is in every version of the documents.
 N: The reason is energy, not a sugar emergency. A kitten this size has very little stored energy, she's been fasted, and she's just spent half an hour fighting the cold. A little food once she can swallow gets her fuelled up without anyone having to guess about her blood sugar.
@@ -159,7 +159,7 @@ N: The difference matters. Weird means the drugs are wearing off on their own sc
 N: If you've watched a tech give a sleepy animal a small injection, and seen it perk up a few minutes later, that was a reversal drug. How it works explains a few other things too.
 N: Most house cats here are sedated with a mix called D K T: dexmedetomidine, ketamine and butorphanol. Dexmedetomidine provides the deep, heavy sleep, and it also slows the heart, which is one reason the techs watch heart rate so closely. It has an antidote, atipamezole, sold as Antisedan, which blocks exactly the receptor dexmedetomidine works on. Give it, and that part of the sedation lifts.
 N: But it only reverses that one drug. The ketamine is still working, so a reversed cat can still look drunk and wobbly. Juniper, as a feral, got a different mix called T K X, and its reversal, yohimbine, only undoes the xylazine, one of its three drugs. And the dogs' usual sedation, ketamine with acepromazine, has no reversal at all. They sleep it off, which is one more reason the rubbing matters.
-N: Drugs are drawn up and dosed by techs. Whether volunteers ever give a reversal injection is still a question for the staff.
+N: Drugs are drawn up and dosed by techs, but at the clinic volunteers do give the reversal injection. So know what it does, and what it doesn't: it lifts one drug, not the whole sedation, and a reversed animal still needs watching.
 
 == Part eight. The two o'clock crush
 
@@ -198,11 +198,10 @@ N: Then the kennels get cleaned twice. First, spray with disinfectant and wipe t
 
 == Part ten. What's still open
 
-N: Before the quiz, the short list that's left for the staff. The first recording had four questions. You got two answered. Here's what remains, plus one new one.
-N: One. How much can you cover a recovering animal with towels?
-N: Two. Do volunteers ever give the reversal injection?
-N: Three. For heart rate, is a cat between one hundred and one hundred and twenty a call, as the staff's number says, or fine, as the cheat sheet's number says?
-N: Four. Was keeping the tube in until the head was up a rule for that one cat, or for every intubated cat?
+N: Before the quiz, the short list that's left for the staff.
+N: One. How should an intubated cat be positioned while the tube is in?
+N: Two. For heart rate, is a cat between one hundred and one hundred and twenty a call, as the staff's number says, or fine, as the cheat sheet's number says?
+N: Three. Was keeping the tube in until the head was up a rule for that one cat, or for every intubated cat?
 
 == Part eleven. The drive-time quiz
 
@@ -228,9 +227,9 @@ N: Question five. What has to happen right before the tube comes out, and why?
 ~ 5
 N: Deflate the cuff, so you don't drag a balloon through the voice box. Cuff, tie, out.
 ~ 1.5
-N: Question six. An intubated cat comes into recovery. How does it lie, and when does the tube come out?
+N: Question six. An intubated cat comes into recovery. When does the tube come out?
 ~ 5
-N: On its chest, sternal. The tube stays in until it lifts its head and looks around, as the vet instructed.
+N: When it lifts its head and looks around, as the vet instructed.
 ~ 1.5
 N: Question seven. The pulse oximeter reads ninety-four percent. What do you do?
 ~ 5
@@ -268,7 +267,11 @@ N: Question fifteen. An animal's chest hasn't moved for seven seconds after land
 ~ 5
 N: Call a tech, out loud. Then pat the chest.
 ~ 1.5
-N: Question sixteen. What two words get an animal off the cot and into its kennel?
+N: Question sixteen. How much of a recovering animal can a towel cover?
+~ 5
+N: The body. Keep the head and the front legs out.
+~ 1.5
+N: Question seventeen. What two words get an animal off the cot and into its kennel?
 ~ 4
 N: Pink and up.
 
