@@ -1,0 +1,281 @@
+#! id: ep01
+#! number: 1
+#! version: 2
+#! title: Episode 1: The Recovery Room
+#! cohost: Nell
+#! published: 2026-12-01
+#! description: One routine surgery day from the recovery cot: the first ten minutes, vitals, the tube, paperwork, kittens, ketamine and discharge. Re-recorded with the clinic staff's answers and the 2026 SOPs.
+#! changes: Version 2. No routine sugar water (newer SOPs and staff). Pulse oximeter target 96. Heart-rate minimums 120 for smaller animals and 60 for large dogs, as the staff teach. Cats are usually not intubated; when one is, it lies sternal and keeps the tube until it lifts its head and looks around. Peroxide goes beside the incision, not on it. Rabies needs the vet's yes on the sheet.
+# Format: "N:" narrator, "M:" Nell (the recovery tech), "~ 3" = 3 seconds of silence,
+# "== Title" = new chapter (a soft chime plays). Lines starting with # are ignored.
+# Text is written to be spoken: numbers and abbreviations are spelled out on purpose.
+# Sources: APA! Recovery How To for Volunteers; Recovery Technician SOP; Recovery Tech cheat sheet;
+# Surgery Recovery Training Checklist and Levels 2026; Surgery Sedation and Pain Control Protocol;
+# Canine and Feline Vaccination Protocol (all from the APA! Protocols and SOPs site, snapshot 1 Dec 2026),
+# plus what the clinic staff told Meta on shift, and the published sources named in the episode.
+
+== Cold open
+
+N: It's a quarter past eleven on surgery day. A big black Labrador mix named Biscuit has just been lifted off the surgery table and laid on the recovery cot in front of you. His towel is still warm. The breathing tube is still in his throat. And his chest isn't moving.
+~ 1.5
+N: You count. One. Two. Three. Four.
+~ 1.2
+N: We'll come back to Biscuit. By the end of this episode you'll know exactly what to do in that moment, and why. But first, let's rewind to the start of the day.
+
+== Welcome back to the recovery room
+
+N: This is The Recovery Room: one surgery day at the Austin Pets Alive clinic, told from the recovery cot. The animals and the people in it are made up. The procedures come from the clinic's own documents: the volunteer how-to, the recovery technician procedures, the recovery tech cheat sheet, and the recovery training checklist.
+N: This is the second recording of this episode. The first one left you a list of questions for the clinic staff, and you went and asked them. Their answers are in here now, along with the newest versions of the documents. Where the documents still disagree, I'll say so. The order of authority is simple: what the clinic staff tell you on shift comes first, then the written procedures, then the published veterinary research.
+N: And every rule comes with its reason. A rule with a reason is much easier to remember, and much easier to apply when something happens that the rule didn't quite predict.
+N: One thing before we start. This is a study aid. On a real shift, the official documents and the staff in the room always win.
+
+== Part one. Seven forty-five
+
+N: Your guide today is Nell, a recovery tech who has done this a few thousand times and has opinions about all of it.
+M: Morning. Grab a coffee if you need one. You won't get another chance until about three.
+N: The day has a shape. Check-in from eight. Recovery set up by about nine fifteen. Take-home pain medicine filled by ten. Surgery from about ten fifteen until the last animal is done. Fosters and adopters collect their animals from five.
+N: While the techs draw up the sedation drugs, there's a job you can help with: putting together the take-home pain medicine. Every animal goes home with a discharge sheet, and its medicine is stapled to that sheet first thing in the morning.
+M: Why make discharge sheets at nine for animals who leave at five? Because at five o'clock you'll have twelve people at the desk and a cot full of sleepy cats. Anything you can do before the first animal lands, you do before the first animal lands.
+N: That's the logic of the whole morning. Recovery is the one part of the day nobody can pause, so everything else gets moved out of its way.
+M: Same goes for the cot. Heating pads. Clean towels. Disinfectant spray. Vaccines in the cooler. Microchips and the scanner. Peroxide. Clippers. Heartworm and feline leukemia tests. A syringe for deflating tube cuffs. If it isn't on the cot by ten, assume you won't have time to fetch it at eleven.
+N: And one habit Nell wants from you before anything else: every animal's paperwork stays with that animal. Sheets that drift away from their animals are how the wrong cat gets the wrong vaccine.
+
+== Part two. The first ten minutes
+
+N: At ten twenty, the first animal comes out of surgery, and Nell tells you the most important fact of the day.
+M: Most animals that crash do it after they come off the oxygen and land in recovery. Not on the table.
+N: That line is straight from the clinic's cheat sheet, which adds: the first five to ten minutes in recovery are vital. The published research agrees. The two thousand twenty anesthesia guidelines from the American Animal Hospital Association report that about forty-seven percent of anesthetic deaths in dogs, and sixty percent in cats, happen after the procedure is over, most of them within three hours.
+N: Here's why. On the table, the animal breathes almost pure oxygen from the anesthesia machine, and someone watches it every second. The moment it's unhooked, it's breathing room air, which is only about twenty-one percent oxygen. But the drugs are still in its body, still slowing its breathing and its heart. Less oxygen, the same drugs, and suddenly fewer eyes. That gap is what recovery exists to close.
+N: Which is why the recovery rules sound so strict.
+M: Never walk away from an animal with a tube in. Never turn your back on it. No phone. Ever. That's an automatic write-up. No animal sits in recovery without someone working on it. And nobody gets buried under a towel where you can't see them breathe.
+N: Every one of those rules is about the same thing: noticing a breathing problem in seconds, not minutes.
+~ 1
+N: Your first patient is Roo, a two-year-old shepherd mix, eighteen kilos, about forty pounds. Nell slides him onto the cot and you start the first four moves. Memorize them as four words. Breathe. Beat. Warm. Rub.
+N: Breathe. Watch his chest. You want a first breath within about seven to ten seconds of landing, and a steady rhythm after that, at least one breath every four to five seconds.
+N: Beat. Find his heartbeat. On a dog lying on its side, you can feel it on the chest wall, just behind the elbow.
+N: Warm. Heating pad, with a dry towel between him and the pad.
+N: Rub. Then you start rubbing, firmly. Scratch his fur, rub his ears and paws, roll him over. And you keep going until the tube is out and he's holding his head up.
+N: If you heard the first version of this episode, you'll notice a word is missing. It used to be five words, and the fourth was sweet: three drops of sugar water on the gums of every animal. That comes from the older volunteer how-to. The newer documents, the recovery technician procedures and the cheat sheet, no longer list it, and the clinic staff told you the same thing: at the clinic, sugar goes on the gums only when the vet orders it for a particular animal.
+N: The research backs the staff. A two thousand twenty-four study of fasted kittens having spays and neuters found they didn't become hypoglycemic after surgery, and that corn syrup on the gums didn't measurably raise their blood sugar anyway. It was one study, so it's not the last word. But the clinic's practice and the evidence point the same way.
+N: Notice what's not on the list either: the paperwork. The surgery sheet says which vaccines and medicines Roo needs, but none of that matters if he isn't breathing. Animal first, paperwork second.
+N: The rubbing might feel like a kindness, something you'd do to be nice. It's actually treatment.
+M: The gas comes out the same way it went in. Through the lungs.
+N: That's the key. The anesthetic gas leaves the body in the animal's breath. Deeper, faster breathing clears it faster, and stimulation is what makes a sleepy animal breathe deeper and faster. Rubbing wakes up the nervous system, the nervous system drives breathing, breathing carries the gas out, and a less anesthetized animal breathes better on its own. You're not petting him. You're helping him breathe the anesthetic out.
+N: Warmth gets its own chapter later. The kittens are the reason it's on the list.
+
+== Part three. Reading the numbers
+
+N: Roo is breathing steadily now. Nell clips a little sensor onto his tongue.
+M: That's the pulse oximeter. It shines light through his tongue and works out how much of his blood is carrying oxygen. The tongue is thin and full of blood vessels, which is exactly what the sensor needs.
+N: The clinic's documents give the number: above ninety-six percent. Below that, tell a tech. Below ninety is serious.
+N: Why does the urgency jump at ninety? Because of a quirk in how blood carries oxygen. Above about ninety percent, the relationship is flat. The oxygen level in the blood can fall a long way while the reading barely moves. So a reading that has dropped even a few points means more has changed than the number suggests. Below ninety, you're on the steep part of the curve. From there, every small further drop sends the reading, and the animal, down quickly.
+N: Nell has a warning about that sensor, though.
+M: The machine is the backup. Your eyes are the monitor. Sensors slip, animals wriggle, readings glitch. If the screen says ninety-nine and the chest isn't moving, believe the chest.
+N: The technician procedures say exactly that: the pulse oximeter is a secondary form of monitoring. The first is your eyes and your hands.
+~ 1
+N: Then heart rate. The documents disagreed here, so you asked, and the staff answered: the minimum depends on the animal's size. One hundred and twenty beats a minute, twice a second, for smaller animals. Sixty for large dogs.
+N: Two of the written documents, the training checklist and the cheat sheet, put the line for cats and small dogs a little lower, at one hundred. The older volunteer how-to says one hundred and twenty for everyone. The staff's answer combines them: one hundred and twenty for the small ones, sixty for the big ones. That's what you work to. If a cat sits between one hundred and one hundred and twenty, say so. That's exactly what a tech wants to hear about early.
+N: The reason for the split is body size. Small bodies run fast. A cat or a chihuahua has a much quicker heartbeat than a Great Dane, for the same reason a hummingbird's heart races compared with an elephant's. Small animals lose heat faster and burn energy faster, so their hearts work at a quicker pace. A sleepy Labrador at seventy-five beats a minute is perfectly fine. Under a flat one-twenty rule, you'd raise the alarm for nothing.
+N: And the rule of thumb: fast is fine, slow is not.
+M: A racing heart in recovery usually means the animal is waking up, or it's sore, and soreness is the pain medicine's job. A slow heart can mean the drugs are still too deep, or the animal is getting cold. Cold hearts beat slower. And some of the sedatives slow the heart on purpose. We'll get to those.
+N: A slow heart matters because the blood the heart delivers is roughly the number of beats times the blood moved per beat. Halve the beats and, unless something else makes up for it, you halve the oxygen arriving everywhere else.
+N: Breathing follows the same logic. The volunteer how-to says at least one breath every four to five seconds. The technician procedures say the first breath should come within seven to ten seconds of landing. Those don't conflict. One is the first-breath check, the other is the rhythm afterwards. Fast is fine. Long pauses are not.
+~ 1
+N: Last, the gums. Lift Roo's lip. You're looking for pink, about the colour of a fingernail.
+N: Gums are one of the few places you can see blood directly, through a thin layer of tissue. Pink means blood is flowing and it's carrying oxygen. Pale or white means not enough blood is getting there, from blood loss or poor circulation. Grey points to poor circulation too. Blue means the blood that is there isn't carrying enough oxygen. Any of those, you call a tech.
+N: Roo's gums are black. That's fine. It's pigment, like a freckle. Plenty of dogs have patchy black gums, and it tells you nothing about circulation.
+N: Then the press test, called capillary refill time. Press a fingertip on a pink patch of gum until it goes white, let go, and count how long the pink takes to come back. Two seconds or less is normal. Longer means blood is slow to return, which means circulation is struggling.
+M: And here's a creepy one. Refill time can still look normal for a little while after the heart has stopped, because blood just drains back into the gum. So never trust one sign on its own. Chest moving, heart beating, gums pink. All three.
+~ 1
+N: Now, back to a quarter past eleven, and Biscuit.
+N: Biscuit is on the cot. The tube is in. His chest hasn't moved. You counted to four. Then five. Six. Seven.
+N: Here's the sequence from the recovery technician procedures. Expect a first breath within seven to ten seconds of landing. If there's none, pat the chest, one to three times. If there's still nothing and the tube is in, give one short breath through the tube, just enough to make the chest rise. If there's still no breath of its own five seconds later, the vet or the surgery tech comes immediately.
+N: But that sequence was written for techs. For you, as a volunteer, there's a step zero, and the volunteer how-to is very clear about it. Alert a tech or the doctor right away. Out loud. Even if they look busy. Especially if they look busy.
+N: So at seven seconds you say, loudly, "Nell, Biscuit isn't breathing." And you pat his chest. Once. Twice.
+N: Biscuit takes a big, slightly offended breath. Then another.
+M: Good. That's exactly right. Call first, then pat. Keep rubbing him. He's a heavy sleeper.
+N: Why does a pat work? For the same reason rubbing does. Breathing under anesthesia depends on the brain's drive to breathe, and the drugs blunt that drive. A sharp physical stimulus kicks it back on. Most of the time, that's all it takes. When it isn't, you want a tech's hands already on the way, which is why you call first.
+
+== Part four. The tube
+
+N: A few minutes later, Roo begins to stir. He coughs around his tube, a wet, gaggy cough. Your instinct says pull it out. Don't.
+M: Coughing isn't the signal. Swallowing is.
+N: Coughing only means the tube is tickling a throat that's starting to feel things again. Swallowing means something more important: the reflexes that protect the airway are back. When an animal swallows, the voice box closes over the windpipe so saliva and food go to the stomach instead of the lungs. An animal that can swallow can protect its own airway. An animal that can't still needs the tube to do that job.
+N: The recovery technician procedures put it as: extubate once swallowing, or lifting its head. Either sign tells you the animal is waking up enough to look after its own airway.
+N: So you watch his throat, and when you see a clear swallow, it's time. Nell makes you say the order back to her.
+M: Cuff, tie, out.
+N: Cuff first. Near the tip of the tube is a small balloon, the cuff, inflated to seal the tube inside the windpipe. Before the tube comes out, you deflate the cuff with the syringe on the cot. Pull the tube with the cuff still inflated, and you drag a balloon through the narrowest part of the airway, the voice box. That can scrape or even tear the lining, especially in small, delicate airways.
+N: Then undo the tie that holds the tube to the jaw. Then slide the tube out in one smooth motion, following its curve. Afterwards, the cuff gets blown back up and the tube goes into the cleaning solution, so the whole balloon gets cleaned. At the end of the day, the tubes are scrubbed inside and out with a soapy brush, with the cuff inflated only to a soft bubble, not taut.
+~ 1
+N: Now, cats. At the clinic, most cats aren't intubated at all. They're kept asleep with anesthetic gas without a breathing tube, which is why you should check each animal rather than assuming. But every so often, a cat with a particular condition is intubated, and you saw one. Here's what the vet told you to do.
+M: An intubated cat lies on its chest, sternal, not on its side. And the tube stays in until the cat can lift its head and is looking around.
+N: Why sternal? Lying on its chest lets both lungs expand evenly. On its side, the lower lung gets squashed by the weight of the body and the organs. It also keeps the head and neck lined up with the tube, so the airway stays straight and open. The feline anesthesia guidelines from the American Association of Feline Practitioners treat getting back onto the chest as one of the milestones of a good recovery.
+N: Here's the one place where the vet's instruction and the general literature point different ways, so it's flagged for you. Veterinary nursing references usually take a cat's tube out earlier than a dog's, before full swallowing, at the first ear flick or strong blink, because cats are prone to a spasm of the voice box when something irritates it. Keeping the tube in until the head is up is the opposite approach, and it's the one used for animals whose airway can't be trusted on its own, like flat-faced breeds.
+N: So the likely explanation is that it was about that cat's condition, not a rule for every cat. The vet's instruction wins on shift, every time. But it's worth one quick question next time: was that for this cat, or for every intubated cat?
+
+== Part five. Sheet, scan, swallow, shots
+
+N: Roo is breathing, his heart is steady, he's warm, and he's been rubbed half awake. Now it's the paperwork's turn. The second half of the routine is four more words. Sheet. Scan. Swallow. Shots.
+N: Sheet. Read the surgery sheet. It tells you whether Roo needs vaccines, dewormer, a heartworm test, a microchip, or extra medicine. Gather everything now, so you never have to leave the cot.
+N: Scan. Every animal gets scanned for a microchip, every time, even if there's already a number on the sheet.
+M: Scan the animal. Scan the chip. Chip. Scan the animal. Sticker.
+N: Five steps, and each one exists because something goes wrong without it.
+N: Scan the animal first, all over, because it might already be chipped. A second chip means two numbers for one dog, and a shelter scanning a lost pet years from now might find the wrong one. If there is a chip, its number goes on the sheet, or gets checked against the number that's already there.
+N: Scan the new chip before it goes in, because chips occasionally arrive dead. Better to find out while it's still in the packet.
+N: Insert it under the skin between the shoulder blades. Lift a little tent of skin and slide the needle into the tent, not into the muscle. Between the shoulder blades is the standard spot in the United States, so anyone scanning a found dog knows where to look first.
+N: Scan the animal again, because a chip can stay stuck in the needle or slip back out of the hole. And put the chip's sticker on the sheet, because a chip nobody recorded is a chip nobody can look up.
+N: Swallow. That's the tube, which you already know.
+N: Shots. Vaccines and dewormer go in once the tube is out and the animal is lifting its head. Not while it's asleep.
+N: The documents don't give a reason for that one, so here's my best reading: those first minutes belong to the airway, and a needle can wait.
+M: Airway first. Everything else is a guest.
+N: One vaccine has an extra rule: rabies. The clinic's vaccination protocol says rabies is never given before twelve weeks of age. That's a legal requirement, and a vet must oversee every rabies vaccine. For young animals, the vet has to be sure the animal is old enough, so at the clinic you only give a young cat or dog its rabies shot if the vet has ticked it, or written yes, next to rabies on the sheet. No tick, no rabies.
+N: The protocol gives the law as the reason. It also describes how the vet is asked when they're not in the room: a message with a photo, of the front teeth if the animal's age isn't known for sure, so the vet can judge it. The written protocol even has a fallback for when the vet doesn't reply in time. In recovery, though, the staff gave you the simpler rule, and it's the stricter one: no tick, no rabies. Stricter wins. Ask a tech if a sheet is unclear.
+N: Medicine by mouth follows the airway logic, and this time the documents are explicit. Pills and liquids only go in once the animal is swallowing and alert. Anything you put in the mouth of an animal that can't swallow properly can end up in its lungs.
+
+== Part six. Pip, small and cold
+
+N: At noon, the kittens start arriving. The first is Pip, a ten-week-old ginger kitten. She weighs one point two kilos, under three pounds, and she comes off the table noticeably cool.
+N: This is why warm is one of the four words.
+M: Small things get cold fast, and cold things wake up slowly.
+N: Pip loses heat for three reasons. First, anesthesia switches off much of the body's thermostat. The drugs open up the blood vessels in the skin, so warm blood flows out to the surface and loses its heat, and shivering doesn't work properly. Second, a spay means an open belly for a while, and an open belly loses heat like an open window. Third, size. A small body has a lot of surface for its volume, so it loses heat much faster than a big one. That's why the documents single out kittens, puppies, and dogs under two point three kilos, five pounds.
+N: And cold makes everything else worse. A cold body breaks down drugs more slowly, so the anesthetic hangs around longer, so the animal stays sleepy, moves less and makes less heat. It's a loop, and your job is to break it.
+N: So, heating pad on low, never higher, with a dry towel between Pip and the pad. A sedated animal can't move away from something too hot, and heating-pad burns often don't show up until days later, long after the animal has gone home.
+N: Cover her ears, her tail and her paws. They're thin and they stick out, so they leak heat. But never cover the nose or the mouth.
+N: And if a towel gets wet, swap it straight away. Water pulls heat out of a body roughly twenty-five times faster than air does.
+N: There's still one tension in the documents here, and it's still open. The volunteer how-to says wrap them up. The cheat sheet says no towels covering sedated animals: everyone stays in full view. The way to satisfy both is to cover the body, ears, paws and tail, and leave the head and chest where you can see them breathe. That's my best reading, and it fits the published guidelines, but it's a question for the staff.
+~ 1
+N: Once Pip is awake and swallowing, she gets a little food: half a milliliter to one milliliter of gruel or wet food, a little on the tongue, or by syringe. Every animal under three pounds, about one point four kilos, gets it. That one is in every version of the documents.
+N: The reason is energy, not a sugar emergency. A kitten this size has very little stored energy, she's been fasted, and she's just spent half an hour fighting the cold. A little food once she can swallow gets her fuelled up without anyone having to guess about her blood sugar.
+M: Only once she's swallowing, mind. Same rule as the pills. Food in a throat that can't swallow goes the wrong way.
+
+== Part seven. Juniper, and the drugs
+
+N: At one o'clock, Juniper arrives. She's a feral cat from a barn colony, and she's the reason the cheat sheet has a special line about towels. A feral cat can be partly covered, as long as one side stays open and visible. Waking up in full view of a room full of humans is frightening for a feral cat, and a calmer feral cat is safer for everyone.
+N: Juniper wakes up weird. Her eyes are wide open, with huge pupils. Her head bobs. She stares intently at a corner of the room where nothing is happening.
+N: That's normal. The sedation mixes in the clinic's surgery protocol contain ketamine, a dissociative drug. It disconnects the parts of the brain that make sense of the outside world, so animals keep their eyes open, look drunk, and seem to see things that aren't there. Big pupils come with the package.
+M: Drunk is fine. Lethargic isn't. If she can't lift her head and won't move, that's when you call me.
+N: The difference matters. Weird means the drugs are wearing off on their own schedule. Flat, floppy, not responding means something may be wrong: too cold, low blood sugar, too much drug still on board, or a circulation problem. One is a hangover in progress. The other is a problem.
+~ 1
+N: If you've watched a tech give a sleepy animal a small injection, and seen it perk up a few minutes later, that was a reversal drug. How it works explains a few other things too.
+N: Most house cats here are sedated with a mix called D K T: dexmedetomidine, ketamine and butorphanol. Dexmedetomidine provides the deep, heavy sleep, and it also slows the heart, which is one reason the techs watch heart rate so closely. It has an antidote, atipamezole, sold as Antisedan, which blocks exactly the receptor dexmedetomidine works on. Give it, and that part of the sedation lifts.
+N: But it only reverses that one drug. The ketamine is still working, so a reversed cat can still look drunk and wobbly. Juniper, as a feral, got a different mix called T K X, and its reversal, yohimbine, only undoes the xylazine, one of its three drugs. And the dogs' usual sedation, ketamine with acepromazine, has no reversal at all. They sleep it off, which is one more reason the rubbing matters.
+N: Drugs are drawn up and dosed by techs. Whether volunteers ever give a reversal injection is still a question for the staff.
+
+== Part eight. The two o'clock crush
+
+N: By two o'clock the cot is full. Three cats, two dogs and a puppy, all at different stages of waking up.
+N: First rule of a crowded cot: keep them apart. Nobody touches anybody. Nobody shares a towel or a blanket. And nobody lies facing anybody else, where they could breathe on each other's faces.
+N: Shelter animals carry things. Coughs and sneezes from respiratory infections travel in droplets, and a sneeze from one cat lands straight on the face of the cat opposite. Towels carry germs from one animal to the next. And recovering animals are run down: stressed, cold and freshly operated on. It's the worst possible time to catch something.
+M: And if the cot fills up faster than you can wake them, say so. Tell the surgery tech or the gopher. They can slow down, or do a longer surgery next to give you time.
+N: That isn't you failing. The technician procedures tell you to do exactly that.
+~ 1
+N: Then you notice the puppy's incision is oozing. A thin red line along the stitches, slowly spreading.
+N: Your instinct is to wipe it and check. Don't.
+N: Press a towel or a paper towel on it, and hold it there for a full two minutes. No peeking at thirty seconds. No wiping.
+N: Bleeding stops in stages. First, sticky cells in the blood called platelets pile up into a soft plug. Then a mesh of protein forms around them and firms it up into a clot. That takes a few minutes of stillness. Every time you lift the towel to look, or wipe the area, you tear off the half-built plug, and the clock starts again.
+M: Two minutes feels like forever. Count it out loud if you have to.
+N: Once it's stopped, you clean up with hydrogen peroxide, and here's how the clinic does it. Spray the peroxide beside the incision, never directly on it. Then wipe with gauze, drawing the peroxide in from the sides to lift the blood off the skin and fur. Same for the leg where the needle went in.
+N: Why not spray it straight on? Peroxide kills bacteria, but it also kills fibroblasts, the cells that rebuild tissue and close a wound. It's good at dissolving dried blood on skin and fur, and bad for the cut itself. Wildlife and wound-care guidance makes the same point: peroxide damages living cells, so it isn't used to flush wounds.
+N: And nothing goes home bloody. A foster who sees blood will panic, and if the fur starts out clean, any new bleeding at home is easy to spot.
+~ 1
+N: Biscuit, meanwhile, is ready for his kennel. His head is up, steady, and his gums are pink. That's the exit test, and it's two words: pink and up.
+N: But Biscuit weighs thirty-two kilos, about seventy pounds. Anything over twenty kilos, forty-five pounds, gets two people. Partly for your back. Partly because the last thing a dog with a fresh belly incision needs is to be dropped.
+N: And recovery doesn't stop at the kennel door. Every time you walk past the kennels or the hallway, you look in. Is the animal alert enough? Drunk is fine, flat isn't. Are the gums still pink? Is the incision clean and not dripping? Has every small animal been fed a little? The animals in kennels are the ones nobody is watching closely any more, which is exactly why they get a glance every time you pass.
+
+== Part nine. Five o'clock
+
+N: Through the afternoon, the techs start calling caretakers to come for their animals. The rule is different for cats and dogs. A cat's caretaker can be called as soon as the cat is in its carrier. A dog's caretaker isn't called until the dog can crawl or stand on its own.
+N: The documents don't say why. The likely reason is practical. A cat in a carrier can be handed over as it is. A dog has to leave on its own feet, or nearly, and nobody wants a foster to arrive and find their dog still flat on the floor.
+N: And before anyone calls, check the sheet to make sure that animal has actually had its surgery. Asking a family to collect a dog that's still waiting for the table is a conversation nobody enjoys.
+~ 1
+N: At five, the families arrive. Every animal that leaves passes the same four checks.
+N: One. The caretaker has the post-op instructions.
+N: Two. The animal is clean. No blood, no poop.
+N: Three. Pink and up. Gums pink, head up, alert.
+N: Four. The take-home medicine is handed over.
+N: If three or more people are waiting, or anyone has waited more than fifteen minutes, ask the surgery tech or the gopher for help.
+N: Then the kennels get cleaned twice. First, spray with disinfectant and wipe them out. Then spray again and leave them to air dry. The first pass removes the dirt. The second pass is the one that kills germs, and it only works if the disinfectant stays wet on the surface long enough to do its job.
+
+== Part ten. What's still open
+
+N: Before the quiz, the short list that's left for the staff. The first recording had four questions. You got two answered. Here's what remains, plus one new one.
+N: One. How much can you cover a recovering animal with towels?
+N: Two. Do volunteers ever give the reversal injection?
+N: Three. For heart rate, is a cat between one hundred and one hundred and twenty a call, as the staff's number says, or fine, as the cheat sheet's number says?
+N: Four. Was keeping the tube in until the head was up a rule for that one cat, or for every intubated cat?
+
+== Part eleven. The drive-time quiz
+
+N: Quiz time. I'll ask a question and leave a pause. Answer out loud. Any passengers will just have to cope.
+~ 1.5
+N: Question one. What are the four words for the moment an animal lands on the cot?
+~ 5
+N: Breathe. Beat. Warm. Rub.
+~ 1.5
+N: Question two. Do recovering kittens get sugar water on their gums?
+~ 5
+N: Not routinely. Only when the vet orders it for that animal.
+~ 1.5
+N: Question three. Why does rubbing a recovering animal speed up its recovery?
+~ 5
+N: Stimulation makes it breathe deeper and faster, and the anesthetic gas leaves through the lungs.
+~ 1.5
+N: Question four. A dog coughs around its tube. Do you take the tube out?
+~ 5
+N: No. Wait for a swallow, or the head lifting. Coughing is just irritation.
+~ 1.5
+N: Question five. What has to happen right before the tube comes out, and why?
+~ 5
+N: Deflate the cuff, so you don't drag a balloon through the voice box. Cuff, tie, out.
+~ 1.5
+N: Question six. An intubated cat comes into recovery. How does it lie, and when does the tube come out?
+~ 5
+N: On its chest, sternal. The tube stays in until it lifts its head and looks around, as the vet instructed.
+~ 1.5
+N: Question seven. The pulse oximeter reads ninety-four percent. What do you do?
+~ 5
+N: Tell a tech. The clinic's target is above ninety-six.
+~ 1.5
+N: Question eight. What are the minimum heart rates the staff gave you?
+~ 5
+N: One hundred and twenty for smaller animals. Sixty for large dogs. Fast is fine, slow is not.
+~ 1.5
+N: Question nine. A dog's gums are black. Problem?
+~ 5
+N: No. It's pigment. Pale, white, grey or blue are the colours to worry about.
+~ 1.5
+N: Question ten. The five microchip steps?
+~ 6
+N: Scan the animal. Scan the chip. Chip. Scan the animal. Sticker.
+~ 1.5
+N: Question eleven. A twelve-week-old kitten's sheet lists rabies, with nothing next to it. Do you give it?
+~ 5
+N: No. A young animal gets rabies only when the vet has ticked it or written yes next to rabies.
+~ 1.5
+N: Question twelve. An incision is oozing. What do you do, and how do you clean it afterwards?
+~ 6
+N: Press for a full two minutes, no peeking. Then spray peroxide beside the incision, not on it, and wipe it in from the sides with gauze.
+~ 1.5
+N: Question thirteen. A kitten under three pounds is awake and swallowing. What does she get?
+~ 5
+N: Half a milliliter to one milliliter of gruel or wet food.
+~ 1.5
+N: Question fourteen. A cat in its kennel is wobbly, head-bobbing and staring at nothing, with huge pupils. Problem?
+~ 5
+N: No. That's the ketamine. Lethargy is the problem: a cat that can't lift its head.
+~ 1.5
+N: Question fifteen. An animal's chest hasn't moved for seven seconds after landing. As a volunteer, what's your first move?
+~ 5
+N: Call a tech, out loud. Then pat the chest.
+~ 1.5
+N: Question sixteen. What two words get an animal off the cot and into its kennel?
+~ 4
+N: Pink and up.
+
+== Sign-off
+
+N: That's the recovery room. Four words to land: breathe, beat, warm, rub. Four words for the paperwork: sheet, scan, swallow, shots. Two words to leave: pink and up.
+N: And behind every one of them is the same idea. The drugs are still working after the surgery stops, and for those first ten minutes, you're the one watching.
+N: Play this again in a couple of days, and try the quiz before you listen to the explanations. Testing yourself, spaced out over days, sticks far better than listening twice in a row.
+M: And if anything on the cot worries you, call me. Even if I look busy.
+N: Especially if she looks busy.

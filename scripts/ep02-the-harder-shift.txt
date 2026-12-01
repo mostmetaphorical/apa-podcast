@@ -1,0 +1,154 @@
+#! id: ep02
+#! number: 2
+#! version: 1
+#! title: Episode 2: The Harder Shift
+#! cohost: Dana
+#! published: 2026-12-01
+#! description: A harder surgery day: a stubborn blood draw, Convenia, a pug's airway, a diabetic cat, a FeLV-positive cat, cold kittens, a rough wake-up, bleeding after a spay, and vomiting while groggy.
+#! changes: First recording. Checked against the APA! SOPs snapshot of 1 Dec 2026.
+# Format: "N:" narrator, "M:" Dana (a fictional recovery lead), "~ 3" = seconds of silence,
+# "== Title" = new chapter. Lines starting with # are ignored. Written to be spoken.
+# Sources: APA! How to do Bloodwork; APA! Medication Dosage Chart; Parvo Medical Protocol Handbook;
+# Feline Diabetes protocol; Surgery Scheduling Eligibility Requirements (FIP/FeLV); FeLV adopter guidance;
+# Vaccine Reaction protocol; Recovery Tech cheat sheet (APA! SOP site snapshot 1 Dec 2026);
+# Convenia FDA label; AAFP Feline Anesthesia Guidelines 2018; AAHA diabetes guidance; Zoetis and AAHA on
+# brachycephalic anesthesia; ASPCApro pediatric spay/neuter; corn syrup study 2024 (PMC11129223);
+# Clinician's Brief on rough recoveries and on spay complications; dvm360 WRNC 2018 on wound care.
+
+== Cold open
+
+N: Episode one was a smooth day. Today is not. The board has a pug, a diabetic cat, a cat with feline leukemia, a litter of eight-week-old kittens, and one dog whose veins have apparently gone into witness protection. Dana is running recovery, and she has a new volunteer shadowing her: you.
+M: Rule one for a hard day. Everything goes wrong faster when the paperwork gets separated from the animal. The sheet travels with the patient, every time. Now. Let's draw some blood.
+
+== Part one. The vein that wouldn't
+
+N: The first patient needs a blood sample. The vein will not cooperate.
+M: First, pick the right vein. In dogs, the usual choices are the cephalic vein on the front of the foreleg, the lateral saphenous on the outside of the hind leg, and the jugular in the neck. In cats, add the medial saphenous, on the inside of the thigh. A cat stretched out on its side barely notices that one.
+N: Why does the choice matter so much? Small animals have small, thin-walled veins that collapse easily. A bigger vein forgives mistakes, which is why, for tiny patients, many techs go to the jugular: it's the largest vein you can reach.
+M: Second, the holder matters as much as the needle. The person holding blocks the vein above the site, like a tourniquet, so blood pools and the vein plumps up. If the holder relaxes their grip, the vein flattens and you'll swear you missed.
+M: Third, anchor the vein. Put your thumb along one side of it and pull the skin gently tight, because veins roll away from the needle.
+N: Fourth, pull gently. The classic mistake is pulling the plunger hard. Strong suction sucks the vein wall against the needle tip, and the blood stops even though you're perfectly placed. Pull slowly, and pause if it stops.
+N: Fifth, needle size, and here the clinic's own how-to has something specific. If the test needs a purple-top tube, the one with the anti-clotting chemical in it, avoid a twenty-five gauge needle. A needle that fine can damage the red blood cells as they squeeze through, and the lab results come back wrong.
+M: And our bloodwork how-to adds three more. Label the tubes with the animal's I D before you start. Fill the purple top first, and rock it gently to mix. And if the draw is really slow, the blood may start clotting before it reaches the tube, so you might need a fresh sample for the purple top.
+N: Why purple first? Because blood starts to clot the moment it leaves the vein, and the purple tube's whole job is to stop that. The serum tube, the tiger top, actually wants the blood to clot, so it can wait.
+M: And some animals are just hard. If the experienced tech is struggling too, the problem probably isn't you. Two tries, then let someone else have a go, or switch veins. Every failed attempt bruises the vein and makes the next try harder.
+N: That last rule is Dana's, not a written one. But it matches what you saw: on your shift, the tech had as much trouble as you did.
+
+== Part two. Convenia, the two-week antibiotic
+
+N: On the pug's medication sheet, there's one injection: Convenia.
+M: Convenia is cefovecin, an antibiotic in the cephalosporin family. Its trick is how long it lasts. One injection under the skin keeps working for about fourteen days.
+N: Why would a shelter love that? Because a course of pills only works if someone actually gets the pills into the animal, twice a day, for days. In a shelter or a new foster home, that often fails. One shot takes the human out of the equation. It's why the clinic's parvo protocol uses it for puppies treated at home: one Convenia injection before they leave, given by a vet or a tech.
+M: The clinic's dosage chart gives the numbers. Mix the powder with ten milliliters of sterile water, which makes eighty milligrams per milliliter. The dose is eight milligrams per kilo, which works out to zero point zero four five milliliters per pound, under the skin, once. That matches the manufacturer's label.
+N: One thing on that chart is wrong, and it's worth knowing so it doesn't confuse you. The chart's Convenia row has the word maropitant in brackets. Maropitant is a different drug: it's Cerenia, the anti-nausea injection. The clinic's own parvo handbook names Convenia correctly as cefovecin, and so does the label. Same row, wrong label in brackets.
+M: Where does it live? In the fridge. The label says store it refrigerated, and don't freeze it.
+N: Two more label facts. Because it lasts two weeks, you can't take it back: the label says it can stay in the body for up to sixty-five days, so a bad reaction can't be undone by stopping. And the label's minimum age is four months. Many parvo puppies are younger than that, so using it there is the vet's decision to use it off-label, which vets are allowed to make. You give exactly what's on the sheet.
+
+== Part three. The pug, or why some dogs have no spare airway
+
+N: The pug wakes up snoring. That's normal, and also the warning.
+M: Pugs, bulldogs, French bulldogs, and flat-faced cats like Persians are called brachycephalic. All the soft tissue of a long nose is squeezed into a short face: a long soft palate, narrow nostrils, a crowded throat. Awake, they manage. Under anesthesia, the muscles that hold that airway open relax, and it can close.
+N: That's why the rule changes for them. The tube stays in longer than for other dogs, often until the dog is really awake and won't tolerate it any more. The tube is the only thing guaranteeing an open airway, so it comes out as late as possible.
+M: After the tube comes out: on the chest, head and neck stretched forward, head slightly raised, tongue gently pulled forward out of the mouth so it can't fall back and block the throat. And you don't walk away. Listen for loud, high-pitched noise on the in-breath, look for blue or grey gums, or a dog straining with every breath. Any of those, call the vet immediately.
+N: The team also keeps a clean tube ready, because a flat-faced dog sometimes has to be re-intubated quickly. None of this is in a written clinic protocol; it comes from published anesthesia guidance from Zoetis, the American Animal Hospital Association, and the World Small Animal Veterinary Association. Confirm with the clinic what they want.
+N: The clinic's documents do mention flat faces in one place: the vaccine reaction protocol. Any swelling of the muzzle in a flat-faced dog or cat is treated as a severe reaction. Same reason. There's no spare room in that airway for swelling.
+N: And one more thing to watch: these dogs overheat easily too. Panting is how dogs cool down, and a narrow airway makes panting inefficient. So a pug can be at risk from cold under anesthesia, and from heat once it's awake and stressed.
+
+== Part four. The diabetic cat
+
+N: Next on the board: a diabetic cat. Normally a routine patient. Today, a balancing act.
+M: Diabetes means the cat can't control its own blood sugar, so it gets insulin. Insulin lowers blood sugar. Food raises it. Before surgery, the cat has been fasted. See the problem?
+N: Insulin with no food can push blood sugar dangerously low. That's why diabetic patients often go first on the schedule, so they can eat again as early as possible, and why the insulin dose on surgery day is a vet decision.
+M: Here's where the sources differ, so listen carefully. The clinic's diabetic cat protocol has a rule for any day a diabetic cat eats less than half its meal: don't give the insulin. Check its blood sugar first. If it's above three hundred and fifty, give half the dose. If it's below, give none.
+N: The feline anesthesia guidelines from the American Association of Feline Practitioners, written specifically for surgery days, use lower cut-offs. Below about one hundred and forty-five, no insulin. Between one hundred and forty-five and two hundred and seventy, half the dose. Above two hundred and seventy, the full dose.
+N: Both agree on the principle: no food means less insulin, decided by a blood sugar reading, not by habit. They disagree on the numbers. The clinic protocol is written for a cat that isn't eating on an ordinary day. The feline guidelines are written for the day of anesthesia. So for surgery day specifically, the published guidance is the more targeted of the two, and the vet decides. You don't need to remember the numbers. You need to know why the dose changes, and that it isn't yours to change.
+M: In recovery, you're watching for low blood sugar. Weakness that's getting worse, wobbliness, twitching or trembling, glassy eyes, and in bad cases seizures. The tricky part is that a groggy cat already looks weak and wobbly.
+N: So the rule is: if a diabetic cat seems to be getting worse instead of better as the anesthesia wears off, tell the vet. A quick blood glucose check, the small-vein draw from part one, answers the question in a minute. Once the cat can swallow safely, a small first meal comes back: a teaspoon or two of canned food mixed to a slurry.
+
+== Part five. The cat with feline leukemia
+
+N: The last cat today is marked FeLV positive. Feline leukemia virus.
+M: FeLV suppresses the immune system and can cause anemia and cancers over time. But the clinic is clear in its own documents: FeLV-positive cats can have the same quality of life as negative cats, they can recover from routine illness, and they're highly adoptable.
+N: How does it spread? The clinic's guidance says mainly from mother to kitten, through mating, and through repeated, prolonged sharing of body fluids: grooming each other, eating and drinking from the same bowls. It isn't spread to dogs or people. It's a cat-only virus.
+N: That's why the clinic's own adopter guidance is surprisingly relaxed about the home: a separate room is enough, and it says you don't need hand-washing or dedicated bowls and beds there. The risk is prolonged, intimate contact, not a passing touch.
+M: In the clinic, it's simpler still, because the recovery rules already cover it. Cats are sorted at check-in by sex, FeLV status and ringworm. And on the cot, no animal touches another, no towel is shared, no two animals face each other. Follow those, and the FeLV cat is handled.
+N: The clinic also has a surgery rule for these cats. A positive kitten's spay or neuter is put off until at least four to six months old if possible, so its body and immune system are stronger first. Males can be done nearer four months, because their surgery is less invasive. And ideally, a positive cat lives in a foster home for two weeks before and two weeks after surgery, to keep its stress down and its exposure to other infections low.
+N: Why the care? A weaker immune system means a higher risk of infection at the incision, and some FeLV cats are anemic, with less oxygen-carrying capacity. So watch the gum colour carefully: pale or white gums matter more in this cat than in a healthy one.
+
+== Part six. The kittens, and the cold
+
+N: The afternoon brings a litter of eight-week-old kittens, freshly spayed and neutered. Tiny, fast, and losing heat by the second.
+M: Cold is one of the most common anesthesia problems in small patients. The ASPCA's shelter spay-neuter guidance calls hypothermia common. Anesthesia switches off shivering and opens the blood vessels in the skin, so heat pours out, and a small body has a lot of surface for very little mass.
+N: Why does it matter beyond comfort? A cold body processes anesthetic drugs more slowly, so the animal stays asleep longer, which makes it colder still. It's a loop, and your job is to break it: warm surface, warm towels, but never direct heat on bare skin. The shelter guidance says heat sources go on with a barrier between them and the animal.
+M: Second risk for babies: they have very little stored energy, and they fasted before surgery. That's why young patients are fasted for a shorter time, no more than three to four hours in the shelter guidance, and fed as soon as they're awake and can swallow.
+N: And sugar on the gums? At the clinic, kittens don't get it routinely. It's given only when the vet orders it for a particular animal. A two thousand twenty-four study found fasted kittens having spays and neuters didn't become hypoglycemic after surgery, and that corn syrup on the gums didn't measurably raise blood sugar. One study, so moderate confidence, but it fits the clinic's practice.
+N: What you do watch for is a kitten getting worse instead of better: weaker, trembling, dull. That's a call to the vet, not a guess.
+
+== Part seven. The rough wake-up
+
+N: One dog wakes up thrashing and crying. You assume it's in agony.
+M: Maybe. Or maybe it's emergence delirium: the brain coming back online in the wrong order, confused and disoriented. Thrashing, paddling the legs, crying, not responding to its name.
+N: Why does the difference matter? Because the treatments are opposite. Pain needs more pain relief. Delirium usually needs quiet, dim light, gentle restraint so the animal doesn't hurt itself, and time. Sometimes a light sedative, but that's the vet's call.
+M: Clues. A delirious animal doesn't interact with people and isn't aware of where it is, and its agitation isn't focused on the surgery site. A painful one often guards the incision, flinches when it's touched there, or settles when you speak to it. If you can't tell, don't guess. Get the vet.
+
+== Part eight. Bleeding after a spay
+
+N: A large female dog, post-spay. A small pink spot on the incision.
+M: A little seepage in the first hours is normal. What isn't normal: a spot that keeps growing, blood dripping, swelling at the incision getting bigger, or pale gums with a fast heart rate.
+N: Why are spays the ones to watch? A spay is abdominal surgery, with blood vessels tied off inside. If a tie slips, the bleeding can happen inside the belly, where you can't see it. So the clues are the whole animal, and they're subtle: pale gums, a fast heart rate, a recovery that's slower than it should be, and a body that stays cold. A swollen belly can show up too, but don't wait for it: internal bleeding can be serious before the belly looks any different.
+M: What we do at the clinic: press on whatever is bleeding, for a full two minutes, no peeking. To clean up, spray hydrogen peroxide beside the incision, never directly on it, then wipe with gauze, drawing the peroxide in from the sides.
+N: Why not spray it straight on? Peroxide kills bacteria, but it also kills fibroblasts, the cells that rebuild tissue and close the wound. It's good at dissolving dried blood on skin and fur, and bad for the cut itself. If the bleeding doesn't stop with pressure, call the vet.
+
+== Part nine. Vomiting while groggy
+
+N: The last scare of the day. A dog, still sleepy, starts to retch.
+M: The danger isn't the vomit. It's where it goes. A groggy animal's swallowing and coughing reflexes aren't fully back, so it can breathe the vomit into its lungs. That's aspiration, and it can cause pneumonia.
+N: The feline anesthesia guidelines put it simply: even a fasted animal can vomit around anesthesia, so be ready for it. It's one more reason for lying on the chest with the head level or slightly raised, and why nothing goes in the mouth until the animal can swallow properly. If it vomits: head down and forward so it drains out, clear the mouth, and tell the vet.
+
+== Closing. The shift recap
+
+N: Dana closes the board. Let's run back through what today taught.
+M: Small veins: the biggest vein you can reach, a holder who doesn't let go, a gentle pull, no twenty-five gauge for a purple top, and two tries before you hand it over. Convenia: one shot, two weeks, from the fridge, and it's cefovecin, not maropitant. Flat faces: the tube stays in late, then watch the breathing. Diabetics: no food means less insulin, and the vet decides how much. FeLV: separate, no shared towels, and surgery waits until four to six months if it can. Babies: they get cold and run low on energy fast, and sugar only on the vet's order. Thrashing: work out whether it's confusion or pain. Spays: watch the whole animal, not just the incision, and peroxide goes beside it, not on it. Vomiting: head down, airway clear.
+N: And above all: the sheet stays with the patient.
+
+== The drive-time quiz
+
+N: Quick quiz. Answer out loud.
+~ 1.5
+N: Question one. Which tube do you fill first, and why?
+~ 5
+N: The purple top, because it has to get the blood before it starts clotting.
+~ 1.5
+N: Question two. Which needle do you avoid for a purple-top sample?
+~ 5
+N: A twenty-five gauge. It can damage the red blood cells.
+~ 1.5
+N: Question three. What is Convenia, and where is it kept?
+~ 5
+N: Cefovecin, a two-week antibiotic injection. In the fridge.
+~ 1.5
+N: Question four. After a pug's tube comes out, how do you position it?
+~ 5
+N: On its chest, head and neck forward, head slightly raised, tongue pulled forward. And you stay.
+~ 1.5
+N: Question five. A diabetic cat has been fasted for surgery. Who decides its insulin dose, and based on what?
+~ 5
+N: The vet, based on a blood sugar reading.
+~ 1.5
+N: Question six. How old should an FeLV-positive kitten be for its spay, if it can wait?
+~ 5
+N: At least four to six months.
+~ 1.5
+N: Question seven. A thrashing dog won't look at you and ignores its incision. Pain or delirium?
+~ 5
+N: More likely delirium. If you can't tell, get the vet.
+~ 1.5
+N: Question eight. A spayed dog has pale gums, a fast heart and a slow recovery, but her belly looks normal. Worry?
+~ 5
+N: Yes. Those are the signs of internal bleeding. Call the vet.
+~ 1.5
+N: Question nine. Where does the peroxide go when you clean an incision?
+~ 4
+N: Beside it, never on it. Then wipe it in from the sides with gauze.
+~ 1.5
+N: That's the harder shift. Next episode, harder still.
